@@ -1,0 +1,105 @@
+.about__workflow-card {
+  margin-bottom: var(--space-xl);
+}
+
+.about__pipeline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  align-items: center;
+}
+
+.about__pipeline-step {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: 999px;
+  background: var(--bg-glass);
+  border: 1px solid var(--border-glass);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.about__pipeline-arrow {
+  color: var(--text-muted);
+  margin-left: var(--space-xs);
+}
+
+.about__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-lg);
+  margin-bottom: var(--space-xl);
+}
+
+.about__grid p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.about__tech {
+  margin-bottom: var(--space-xl);
+}
+
+.about__tech-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: var(--space-md);
+}
+
+.about__tech-item {
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  background: var(--bg-glass);
+  border: 1px solid var(--border-glass);
+}
+
+.about__tech-item strong {
+  display: block;
+  margin-bottom: var(--space-xs);
+}
+
+.about__tech-item span {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.about__model-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+}
+
+.about__model-stats div {
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  background: var(--bg-glass);
+  border: 1px solid var(--border-glass);
+}
+
+.about__model-stats span {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: var(--space-xs);
+}
+
+.about__steps {
+  margin-top: var(--space-md);
+  padding-left: var(--space-xl);
+  color: var(--text-secondary);
+}
+
+.about__steps li {
+  margin-bottom: var(--space-xs);
+  text-transform: capitalize;
+}
+
+.about__model h4 {
+  margin-top: var(--space-md);
+}

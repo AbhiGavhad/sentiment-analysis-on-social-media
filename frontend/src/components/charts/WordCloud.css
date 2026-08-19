@@ -1,0 +1,27 @@
+.word-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+  padding: 1rem;
+}
+
+.word-cloud__word {
+  color: var(--primary);
+  font-weight: 600;
+  transition: transform 0.2s ease;
+  cursor: default;
+}
+
+.word-cloud__word:hover {
+  transform: scale(1.08);
+  color: var(--primary-dark);
+}
+
+.word-cloud__empty {
+  text-align: center;
+  color: var(--text-muted);
+  padding: 2rem;
+}

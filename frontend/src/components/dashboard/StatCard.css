@@ -1,0 +1,29 @@
+.stat-card {
+  padding: var(--space-md) !important;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-soft);
+}
+
+.stat-card__content {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.stat-card__icon {
+  font-size: 2rem;
+}
+
+.stat-card__label {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.stat-card__value {
+  font-size: 1.75rem;
+  font-weight: 700;
+}

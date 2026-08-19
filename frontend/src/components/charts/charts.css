@@ -1,0 +1,7 @@
+.chart-card {
+  min-height: 360px;
+}
+
+.chart-card .card__body {
+  min-height: 300px;
+}

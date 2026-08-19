@@ -1,0 +1,17 @@
+.error-message {
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid var(--negative);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  color: var(--text-primary);
+  text-align: center;
+}
+
+.error-message__retry {
+  margin-top: var(--space-sm);
+  background: transparent;
+  border: 1px solid var(--negative);
+  color: var(--negative);
+  padding: var(--space-xs) var(--space-md);
+  border-radius: var(--radius-sm);
+}
